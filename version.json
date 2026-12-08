@@ -1,0 +1,40 @@
+{
+  "android": {
+    "versionName": "1.2.0",
+    "versionCode": 120,
+    "minSupportedVersionCode": 100,
+    "forceUpdate": false,
+    "releaseDate": "2026-12-07",
+    "fileSize": 52428800,
+    "changelog": {
+      "zh": [
+        "优化蓝牙连接稳定性",
+        "新增星空顶灯光模式",
+        "修复部分已知问题"
+      ],
+      "en": [
+        "Improved Bluetooth stability",
+        "Added new lighting effects",
+        "Fixed known issues"
+      ]
+    },
+    "downloadUrls": {
+      "china": "https://download-cn.example.com/app-120.apk",
+      "global": "https://download.example.com/app-120.apk"
+    },
+    "downloadPages": {
+      "china": "https://www.pgyer.com/yourapp",
+      "global": "https://example.com/download"
+    }
+  },
+  "master": {
+	"format": 1,
+	"target": "N32G430C8L7",
+	"address": 134225920,
+	"size": 44496,
+	"version": 65540,
+	"crc32": 1958271714,
+	"sha256": "f2807e8029fdb549671423dc97be838b5590d0b52be53f2408706093a663595b",
+	"releaseNotes": "支持回读已保存的 AI 灯效规则，供 App 首页显示当前灯效。"
+  }
+}
