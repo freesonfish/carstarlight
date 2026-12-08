@@ -1,11 +1,9 @@
 {
   "android": {
-    "versionName": "1.2.0",
-    "versionCode": 120,
-    "minSupportedVersionCode": 100,
+    "versionName": "1.0.0",
+    "versionCode": 10,
     "forceUpdate": false,
     "releaseDate": "2026-12-07",
-    "fileSize": 52428800,
     "changelog": {
       "zh": [
         "优化蓝牙连接稳定性",
@@ -13,17 +11,11 @@
       ],
       "en": [
         "Improved Bluetooth stability",
-        "Added new lighting effects",
         "Fixed known issues"
       ]
     },
     "downloadUrls": {
-      "china": "https://download-cn.example.com/app-120.apk",
-      "global": "https://download.example.com/app-120.apk"
-    },
-    "downloadPages": {
-      "china": "https://www.pgyer.com/yourapp",
-      "global": "https://example.com/download"
+      "global": "https://github.com/freesonfish/carstarlight/releases/download/V1.0.0/carstarlight.apk"
     }
   }
 }
