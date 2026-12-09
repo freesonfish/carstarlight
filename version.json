@@ -1,21 +1,29 @@
 {
   "android": {
-    "versionName": "1.0.0",
-    "versionCode": 10,
+    "versionName": "1.0.2",
+    "versionCode": 3,
     "forceUpdate": false,
-    "releaseDate": "2026-12-07",
+    "releaseDate": "2026-12-09",
+    "fileSize": 12498622,
     "changelog": {
       "zh": [
-        "优化蓝牙连接稳定性",
+        "优化APP，提升体验",
+        "增加灯效",
         "修复部分已知问题"
       ],
       "en": [
         "Improved Bluetooth stability",
+        "Added new lighting effects",
         "Fixed known issues"
       ]
     },
     "downloadUrls": {
-      "global": "https://github.com/freesonfish/carstarlight/releases/download/V1.0.0/carstarlight.apk"
-    }
+	  "common": "https://github.com/freesonfish/carstarlight/releases/download/V1.0.0/carstarlight.apk",
+      "china": "https://www.pgyer.com/carstarlight",
+      "global": "https://carstarlight-apk.freesonfish.workers.dev/carstarlight.apk"
+    },
+  },
+  "iOS": {
+	  
   }
 }
