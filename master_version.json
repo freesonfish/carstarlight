@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "target": "N32G430C8L7",
+  "address": 134225920,
+  "size": 45712,
+  "version": 65536,
+  "crc32": 1106673180,
+  "sha256": "6999ec2254d6b2f5b6b67f27c0ef6be3de006206ffe002a8b5138eb134fe8520",
+  "releaseNotes": {
+    "zh": [
+      "增加常规和组合灯效",
+      "迎宾灯效大优化",
+      "修复若干个问题"
+    ],
+    "en": [
+      "Add regular and combined lighting effects",
+      "Significantly improved welcome lighting effects",
+      "Fixes several issues"
+    ],
+    "hi": [
+      "सामान्य और संयुक्त प्रकाश प्रभाव जोड़ें",
+      "वेलकम लाइट इफ़ेक्ट में बड़ा सुधार",
+      "कई समस्याओं को ठीक किया गया"
+    ]
+  },
+  "downloadUrl": {
+    "url1": "https://github.com/freesonfish/carstarlight/releases/download/V1.0.0/master.bin",
+    "url2": "https://carstarlight-apk.freesonfish.workers.dev/master.bin"
+  }
+}
