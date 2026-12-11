@@ -8,7 +8,7 @@
                     "downloadUrls":  {
                                          "china":  "https://www.pgyer.com/carstarlight",
                                          "other":  "https://carstarlight-app.freesonfish.workers.dev/carstarlight.apk",
-                                         "common":  "https://github.com/freesonfish/carstarlight/releases/download/V1.0.1/carstarlight.apk"
+                                         "common":  "https://github.com/freesonfish/carstarlight/releases/download/V1.0.3/carstarlight.apk"
                                      },
                     "releaseNotes":  {
                                          "zh":  [
