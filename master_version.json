@@ -3,24 +3,24 @@
     "target":  "N32G430C8L7",
     "address":  134225920,
     "size":  45712,
-    "version":  65537,
-    "crc32":  2186441962,
-    "sha256":  "b75dc2b88e60ae5f7151a8e2880a48b7fc9d33cd0b918404227960b0a5c5cbcc",
+    "version":  65541,
+    "crc32":  167203573,
+    "sha256":  "64d3ac5261d0c8dad75ce5a47489aaef6a3f3ccf246976829e4e4dde18a32487",
     "releaseNotes":  {
                          "zh":  [
-                                    "增加常规和组合灯效1",
-                                    "迎宾灯效大优化2",
-                                    "修复若干个问题3"
+                                    "增加常规和组合灯效，总脚本1",
+                                    "迎宾灯效大优化22",
+                                    "修复若干个问题33"
                                 ],
                          "en":  [
-                                    "Add regular and combined lighting effects",
-                                    "Greatly improved welcome lighting effects",
-                                    "Fixes several issues"
+                                    "Add regular and combined lighting effects, master script 1",
+                                    "Significant Optimization of Welcome Lighting Effects 22",
+                                    "Fixed several issues 33"
                                 ],
                          "hi":  [
-                                    "सामान्य और संयुक्त प्रकाश प्रभाव जोड़ें",
-                                    "वेलकम लाइट इफ़ेक्ट में बड़ा सुधार",
-                                    "कई समस्याओं को ठीक किया गया"
+                                    "सामान्य और संयुक्त प्रकाश प्रभाव जोड़ें, कुल स्क्रिप्ट 1",
+                                    "वेलकम लाइटिंग इफ़ेक्ट में बड़ा सुधार 22",
+                                    "कई समस्याओं को ठीक किया गया 33"
                                 ]
                      },
     "downloadUrl":  {
