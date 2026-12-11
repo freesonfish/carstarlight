@@ -1,0 +1,31 @@
+{
+    "android":  {
+                    "versionName":  "1",
+                    "versionCode":  3,
+                    "forceUpdate":  false,
+                    "releaseDate":  "2026-12-11",
+                    "fileSize":  12539122,
+                    "downloadUrls":  {
+                                         "china":  "https://www.pgyer.com/carstarlight",
+                                         "other":  "https://carstarlight-app.freesonfish.workers.dev/carstarlight.apk",
+                                         "common":  "https://github.com/freesonfish/carstarlight/releases/download/V1.0.1/carstarlight.apk"
+                                     },
+                    "releaseNotes":  {
+                                         "zh":  [
+                                                    "测试app升级功能2",
+                                                    "优化体验2"
+                                                ],
+                                         "en":  [
+                                                    "Test app upgrade function 2",
+                                                    "Improved Experience 2"
+                                                ],
+                                         "hi":  [
+                                                    "ऐप के अपग्रेड फ़ंक्शन 2 का परीक्षण करें",
+                                                    "अनुभव को बेहतर बनाना 2"
+                                                ]
+                                     }
+                },
+    "iOS":  {
+
+            }
+}
