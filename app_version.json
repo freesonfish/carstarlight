@@ -1,10 +1,10 @@
 {
     "android":  {
-                    "versionName":  "1",
-                    "versionCode":  3,
+                    "versionName":  "1.0.3",
+                    "versionCode":  4,
                     "forceUpdate":  false,
                     "releaseDate":  "2026-12-11",
-                    "fileSize":  12539122,
+                    "fileSize":  12539934,
                     "downloadUrls":  {
                                          "china":  "https://www.pgyer.com/carstarlight",
                                          "other":  "https://carstarlight-app.freesonfish.workers.dev/carstarlight.apk",
@@ -12,16 +12,16 @@
                                      },
                     "releaseNotes":  {
                                          "zh":  [
-                                                    "测试app升级功能2",
-                                                    "优化体验2"
+                                                    "测试app升级功能，总脚本1",
+                                                    "优化体验1"
                                                 ],
                                          "en":  [
-                                                    "Test app upgrade function 2",
-                                                    "Improved Experience 2"
+                                                    "Test app upgrade function, master script 1",
+                                                    "Optimized Experience 1"
                                                 ],
                                          "hi":  [
-                                                    "ऐप के अपग्रेड फ़ंक्शन 2 का परीक्षण करें",
-                                                    "अनुभव को बेहतर बनाना 2"
+                                                    "ऐप के अपग्रेड फ़ंक्शन का परीक्षण करें, कुल स्क्रिप्ट 1",
+                                                    "अनुभव को बेहतर बनाना 1"
                                                 ]
                                      }
                 },
