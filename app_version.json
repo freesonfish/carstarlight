@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "versionName":  "1.0.3",
-                    "versionCode":  4,
+                    "versionName":  "1.0.1",
+                    "versionCode":  1,
                     "forceUpdate":  false,
-                    "releaseDate":  "2026-12-11",
-                    "fileSize":  12539934,
+                    "releaseDate":  "2026-12-17",
+                    "fileSize":  12553254,
                     "downloadUrls":  {
                                          "china":  "https://www.pgyer.com/carstarlight",
                                          "other":  "https://carstarlight-app.freesonfish.workers.dev/carstarlight.apk",
-                                         "common":  "https://github.com/freesonfish/carstarlight/releases/download/V1.0.3/carstarlight.apk"
+                                         "common":  "https://github.com/freesonfish/carstarlight/releases/download/V1.0.0/carstarlight.apk"
                                      },
                     "releaseNotes":  {
                                          "zh":  [
