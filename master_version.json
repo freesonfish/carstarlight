@@ -2,10 +2,10 @@
     "format":  1,
     "target":  "N32G430C8L7",
     "address":  134225920,
-    "size":  45680,
-    "version":  65543,
-    "crc32":  2450410345,
-    "sha256":  "e20eb39bd2e60d64a4bb46e26c950e65e6ccf621e6362f038a5cbc54686636cc",
+    "size":  45672,
+    "version":  65536,
+    "crc32":  2001742775,
+    "sha256":  "86c29dc5075c974f3efd6a0a70d21c1f4bd40bf87f278c061097c7c48a3d4ed6",
     "releaseNotes":  {
                          "zh":  [
                                     "优化音乐灯效",
