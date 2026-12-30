@@ -1,9 +1,9 @@
 {
     "android":  {
-                    "versionName":  "1.0.2",
-                    "versionCode":  4,
+                    "versionName":  "1.0.3",
+                    "versionCode":  5,
                     "forceUpdate":  false,
-                    "releaseDate":  "2026-12-24",
+                    "releaseDate":  "2026-12-30",
                     "fileSize":  12647854,
                     "downloadUrls":  {
                                          "china":  "https://www.pgyer.com/carstarlight",
@@ -12,16 +12,13 @@
                                      },
                     "releaseNotes":  {
                                          "zh":  [
-                                                    "测试app升级功能，总脚本1",
-                                                    "优化体验1"
+                                                    "优化体验，丰富功能"
                                                 ],
                                          "en":  [
-                                                    "Test app upgrade function, master script 1",
-                                                    "Optimized Experience 1"
+                                                    "Optimized Experience"
                                                 ],
                                          "hi":  [
-                                                    "ऐप के अपग्रेड फ़ंक्शन का परीक्षण करें, कुल स्क्रिप्ट 1",
-                                                    "अनुभव को बेहतर बनाना 1"
+                                                    "अनुभव को बेहतर बनाना"
                                                 ]
                                      }
                 },
